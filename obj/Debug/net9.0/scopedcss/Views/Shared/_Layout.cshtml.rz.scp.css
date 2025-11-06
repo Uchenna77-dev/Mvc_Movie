@@ -1,0 +1,66 @@
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-0uvum7rpp4] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-0uvum7rpp4] {
+  color: #0077cc;
+}
+
+.btn-primary[b-0uvum7rpp4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-0uvum7rpp4], .nav-pills .show > .nav-link[b-0uvum7rpp4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-0uvum7rpp4] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-0uvum7rpp4] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-0uvum7rpp4] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-0uvum7rpp4] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-0uvum7rpp4] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+
+
+/* --- NEW STYLING FOR INPUT PADDING --- */
+
+/* Target the standard Bootstrap form control class for padding */
+.form-control[b-0uvum7rpp4], 
+/* Target select elements */
+select[b-0uvum7rpp4], 
+/* Target all input types that accept text/numbers */
+input[type="text"][b-0uvum7rpp4],
+input[type="number"][b-0uvum7rpp4],
+input[type="date"][b-0uvum7rpp4],
+textarea[b-0uvum7rpp4] {
+    /* Apply vertical (.375rem) and horizontal (.75rem) padding */
+    padding: .375rem .75rem; 
+}
+
+/* ------------------------------------- */
